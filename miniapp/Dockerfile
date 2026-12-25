@@ -1,7 +1,7 @@
 # Mini App image: the built frontend plus the API. Build context is the repo root:
 #   docker build -f miniapp/Dockerfile -t flashcard-miniapp .
 # Base images are pinned by digest (Dependabot bumps them). Tags: node:22-slim, python:3.12-slim
-FROM node:22-slim@sha256:e9f565d32859f0cbfb52125eafe8be39390f24dac302dc3cdf566e8ba3ab21ee AS web
+FROM node:22-slim@sha256:c88745c2d38bc82ba20d2bdfdb18423b1d2b8968dbcfc6dbae140044ed14b31e AS web
 WORKDIR /web
 COPY miniapp/package.json miniapp/package-lock.json ./
 RUN npm ci
